@@ -59,6 +59,18 @@ Due regole semplici:
 1. **Le chiavi non si incollano in chat.** Claude ti dice in quale file o in quale impostazione metterle, e lì le incolli tu.
 2. **La chiave pubblica** può stare nel codice del sito. **La chiave segreta** sta solo in un file chiamato `.env` sul computer, che Claude esclude da GitHub, e nelle impostazioni del progetto su Vercel («Environment Variables», con il tipo «Secret», così dopo il salvataggio nessuno può più leggerla), e solo se l'app ha una parte che lavora sul server. Se Claude propone di usare la chiave segreta nella pagina, o di darle un nome che inizia per `NEXT_PUBLIC_` o `VITE_` (quei nomi finiscono nel sito), fermalo e chiedi un'altra strada.
 
+## I connettori: Claude lavora direttamente su Vercel e Supabase
+
+**Cosa fanno.** Collegano Claude al tuo account: su Vercel vede le pubblicazioni e legge gli errori, su Supabase prepara tabelle e regole. Sono facoltativi: la prima volta conviene fare i passaggi a mano, così vedi cosa succede.
+
+**Dove si collegano.** Nell'app di Claude: **Personalizzazione**, poi **Connettori**, cerchi Vercel o Supabase e accedi.
+
+**Da sapere.** Claude può fare quello che puoi fare tu, quindi:
+
+- fatti chiedere il permesso prima di ogni azione (si imposta nella pagina del connettore, alla voce delle autorizzazioni);
+- prima di dire sì guarda su quale progetto lavora e cosa sta per fare. DROP e DELETE sono i comandi che cancellano;
+- con i dati veri dei clienti tieni Supabase scollegato, e ricollegalo solo quando ti serve.
+
 ## Il percorso, dall'idea al link
 
 1. **Costruisci sul computer.** Apri Claude nella cartella del progetto, fuori dal vault, e costruisci parlandoci. Guardi il risultato nel browser prima che sia online.

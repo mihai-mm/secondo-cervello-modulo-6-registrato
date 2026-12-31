@@ -2,7 +2,7 @@
 
 Nei video hai visto nascere il sito del Birrificio: struttura, design, modifiche a parole. E poi un foglio di contatti che comincia a diventare un'app. Come metterli online, dove tenere i dati e come far entrare solo te lo spiegano le due guide scritte del modulo (lezioni 4 e 6): qui lo fai davvero, un passo alla volta.
 
-Nei video Mihai va veloce e lavora dentro il vault. Qui la strada è più lenta ma vedi ogni passaggio, e il codice sta fuori dal vault. I connettori di Supabase e Vercel non servono.
+Nei video Mihai va veloce e lavora dentro il vault. Qui la strada è più lenta ma vedi ogni passaggio, e il codice sta fuori dal vault. I connettori di Supabase e Vercel non servono per cominciare: se dopo vuoi andare più veloce, nelle lezioni 4 e 6 trovi come si collegano.
 
 Qui fai lo stesso con una cosa tua. Tre strade, scegli tu:
 
@@ -78,6 +78,7 @@ Valgono insieme a quelle del `CLAUDE.md` della cartella in cui lavori; se qualco
 6. **I dati veri dopo il controllo.** Con un foglio della persona, all'inizio si usano dati finti o poche righe. I dati veri dei clienti entrano in Supabase solo dopo `/controlla-sicurezza` senza problemi gravi, e con il suo sì.
 7. **La persona fa i gesti visti nei video.** Quando un passo dice «scrivi tu», mostra la frase e aspetta che la scriva lei: descrivere cosa vuole, chiedere una modifica, incollare un errore.
 8. **Intoppi.** Se qualcosa non torna, chiedi cosa vede sullo schermo o uno screenshot, poi spiega: cosa è successo, perché, l'unica cosa da fare adesso e la strada alternativa. Due tentativi al massimo con lo stesso errore.
+9. **I connettori sono facoltativi.** La strada di questa guida è quella a mano. Se la persona ha già collegato Vercel o Supabase e vuole usarli, prima di ogni azione di' in tre righe su quale progetto lavori e cosa stai per fare, e aspetta il sì. Non cancellare tabelle, dati o progetti, e non toccare progetti diversi da quello di questa guida. Le regole 5 e 6, l'elenco dei file da pubblicare e `/controlla-sicurezza` valgono lo stesso. Se il connettore non risponde o non è collegato, torna ai passaggi a mano.
 
 ## Parte A - Nel vault: prepara la cartella
 
